@@ -516,6 +516,17 @@
    "basis": "Gap grand haussier + ouverture au-dessus du range d'hier",
    "data_asof_paris": "03/12 11:23",
    "frozen_paris": "03/12/2026 11:29"
+  },
+  "outcome": {
+   "open": 27262.0,
+   "close": 27611.8,
+   "high": 27752.0,
+   "low": 27256.6,
+   "pts": 349.8,
+   "direction": "haussier",
+   "determinant": [],
+   "night": "haussier",
+   "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
   }
  }
 }
