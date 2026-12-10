@@ -528,5 +528,88 @@
    "night": "haussier",
    "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
   }
+ },
+ "2026-12-04": {
+  "outcome": {
+   "open": 27139.0,
+   "close": 26885.8,
+   "high": 27267.0,
+   "low": 26780.1,
+   "pts": -253.2,
+   "direction": "baissier",
+   "determinant": [
+    {
+     "extreme": "plus haut",
+     "price": 27267.0,
+     "time_paris": "15:33",
+     "level": "Plus bas d'hier",
+     "level_price": 27256.6
+    }
+   ],
+   "night": "baissier",
+   "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
+  }
+ },
+ "2026-12-07": {
+  "outcome": {
+   "open": 26568.8,
+   "close": 26456.7,
+   "high": 26645.2,
+   "low": 26344.5,
+   "pts": -112.1,
+   "direction": "baissier",
+   "determinant": [],
+   "night": "baissier",
+   "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
+  }
+ },
+ "2026-12-08": {
+  "outcome": {
+   "open": 26542.8,
+   "close": 26683.6,
+   "high": 26787.1,
+   "low": 26450.8,
+   "pts": 140.8,
+   "direction": "haussier",
+   "determinant": [
+    {
+     "extreme": "plus haut",
+     "price": 26787.1,
+     "time_paris": "15:50",
+     "level": "Plus bas semaine précédente",
+     "level_price": 26780.1
+    },
+    {
+     "extreme": "plus bas",
+     "price": 26450.8,
+     "time_paris": "17:04",
+     "level": "Clôture d'hier (16h00 NY)",
+     "level_price": 26456.7
+    }
+   ],
+   "night": "haussier",
+   "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
+  }
+ },
+ "2026-12-09": {
+  "outcome": {
+   "open": 26551.8,
+   "close": 26852.4,
+   "high": 26919.5,
+   "low": 26342.4,
+   "pts": 300.6,
+   "direction": "haussier",
+   "determinant": [
+    {
+     "extreme": "plus bas",
+     "price": 26342.4,
+     "time_paris": "21:21",
+     "level": "Plus bas de la nuit",
+     "level_price": 26358.1
+    }
+   ],
+   "night": "baissier",
+   "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
+  }
  }
 }
