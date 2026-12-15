@@ -660,5 +660,14 @@
    "night": "haussier",
    "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
   }
+ },
+ "2026-12-15": {
+  "prediction": {
+   "label": "pas de biais exploitable",
+   "conviction": null,
+   "basis": "Gap grand baissier + ouverture au-dessous du range d'hier",
+   "data_asof_paris": "15/12 14:58",
+   "frozen_paris": "15/12/2026 15:01"
+  }
  }
 }
