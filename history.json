@@ -668,6 +668,17 @@
    "basis": "Gap grand baissier + ouverture au-dessous du range d'hier",
    "data_asof_paris": "15/12 14:58",
    "frozen_paris": "15/12/2026 15:01"
+  },
+  "outcome": {
+   "open": 26174.3,
+   "close": 25721.8,
+   "high": 26250.3,
+   "low": 25721.2,
+   "pts": -452.5,
+   "direction": "baissier",
+   "determinant": [],
+   "night": "baissier",
+   "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
   }
  }
 }
