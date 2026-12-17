@@ -693,5 +693,18 @@
    "night": "haussier",
    "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
   }
+ },
+ "2026-12-17": {
+  "outcome": {
+   "open": 26733.1,
+   "close": 27418.6,
+   "high": 27421.2,
+   "low": 26711.9,
+   "pts": 685.5,
+   "direction": "haussier",
+   "determinant": [],
+   "night": "haussier",
+   "source": "IC Markets MT5, US100 Cash (USTEC), bougies 1 min, bougies 9:30 et 15:59 heure de New York"
+  }
  }
 }
